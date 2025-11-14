@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:week7/pages/listview_sparate_horizontal.dart';
+// import 'package:week7/pages/Listview.dart';
+// import 'package:week7/pages/MyHomePages.dart';
 
 void main() {
   runApp(const MyApp());
@@ -12,7 +15,8 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'Custom Fonts',
       theme: ThemeData(fontFamily: 'Raleway'),
-      // home: const MyHomePage(),
+      home: ListviewSparateHorizontal(),
+      debugShowCheckedModeBanner: false,
     );
   }
 }
